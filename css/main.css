@@ -1,0 +1,7 @@
+#app ul li {
+    list-style-type: none;
+}
+
+#app li > span.done {
+    text-decoration: line-through;
+}
